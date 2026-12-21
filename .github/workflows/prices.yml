@@ -1,8 +1,6 @@
 name: Weekly Walmart price check
 
 on:
-  push:
-    paths: [".github/calibrate"]   # one-time calibration trigger
   schedule:
     - cron: "17 13 * * 0"   # Sundays, about 8:17 AM Eastern
   workflow_dispatch:
@@ -36,7 +34,7 @@ jobs:
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
-          MAX_CHANGE: ${{ (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.calibrate)) && '3.0' || '0.40' }}
+          MAX_CHANGE: ${{ (github.event_name == 'workflow_dispatch' && inputs.calibrate) && '3.0' || '0.40' }}
         run: python pipeline/update_prices.py
       - name: Save new prices
         if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
