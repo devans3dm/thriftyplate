@@ -21,11 +21,18 @@ GRAPH = "https://graph.facebook.com/v25.0"
 MAX_PER_SERVING = 3.00
 
 def fetch_prices():
-    sheet = os.environ.get("SHEET_ID")
+    sheet, text = os.environ.get("SHEET_ID"), None
     if sheet:
         url = f"https://docs.google.com/spreadsheets/d/{sheet}/gviz/tq?tqx=out:csv&sheet=Prices"
-        text = urllib.request.urlopen(url, timeout=30).read().decode("utf-8")
-    else:
+        try:
+            text = urllib.request.urlopen(url, timeout=30).read().decode("utf-8")
+            if not text.startswith('"ID"') and not text.startswith("ID"):
+                raise ValueError("sheet is not shared for link viewing")
+            print("Prices: Google Sheet")
+        except Exception as e:
+            print(f"Prices: Google Sheet unavailable ({e}); using data/prices.csv")
+            text = None
+    if text is None:
         text = (ROOT / "data" / "prices.csv").read_text()
     rows = list(csv.DictReader(io.StringIO(text)))
     num = lambda v: float(str(v).replace("$", "").replace(",", "") or 0)

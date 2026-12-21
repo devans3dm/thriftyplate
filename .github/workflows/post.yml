@@ -1,9 +1,8 @@
 name: Daily ThriftyPlate post
 
 on:
-  # Daily schedule is off until the first manual posts are up. To turn it on, remove the # from the next two lines.
-  # schedule:
-  #   - cron: "30 16 * * *"   # 11:30 AM Eastern (standard time); 12:30 PM during daylight saving
+  schedule:
+    - cron: "30 16 * * *"   # 11:30 AM Eastern (standard time); 12:30 PM during daylight saving
   workflow_dispatch:
     inputs:
       dry_run:
