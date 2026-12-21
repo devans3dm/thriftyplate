@@ -9,15 +9,19 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CSV_PATH = ROOT / "data" / "prices.csv"
-ACTOR = "tri_angle~walmart-fast-product-scraper"
+ACTOR = "jamhimself~walmart-search-scraper"
 MAX_CHANGE = 0.40  # a price that moved more than 40% in one check is treated as a bad match
 
-def search(query, token):
-    url = f"https://api.apify.com/v2/acts/{ACTOR}/run-sync-get-dataset-items?token={token}&timeout=180"
-    body = {"startUrls": [{"url": "https://www.walmart.com/search?q=" + urllib.parse.quote(query)}],
-            "maxItems": 8, "maxItemsPerStartUrl": 8}
+def search_all(queries, token):
+    """One Apify run for every query; rows come back tagged with their searchQuery."""
+    url = f"https://api.apify.com/v2/acts/{ACTOR}/run-sync-get-dataset-items?token={token}&timeout=290"
+    body = {"searchQueries": queries, "maxResults": 4}
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
-    return json.loads(urllib.request.urlopen(req, timeout=240).read())
+    rows = json.loads(urllib.request.urlopen(req, timeout=300).read())
+    by_query = {}
+    for r in rows:
+        by_query.setdefault(r.get("searchQuery"), []).append(r)
+    return by_query
 
 def money(v):
     if v is None: return None
@@ -33,16 +37,14 @@ def item_price(it):
     return None
 
 def unit_price_per_lb(it):
-    pi = it.get("priceInfo") or {}
-    u = str(pi.get("unitPrice") or it.get("unitPrice") or "").lower()
-    p = money(u)
-    if not p: return None
-    if "/lb" in u: return p
-    if "¢/oz" in u or "c/oz" in u: return round(p / 100 * 16, 2)
-    if "/oz" in u: return round(p * 16, 2)
-    return None
+    """Per-pound price from the listing name's weight, e.g. '... 2.5 lb Tray' at $7.45 -> $2.98/lb."""
+    price = item_price(it)
+    m = re.search(r"(\d+(?:\.\d+)?)\s*(lb|lbs|pound)", str(it.get("name", "")).lower())
+    if not price or not m or float(m.group(1)) <= 0: return None
+    return round(price / float(m.group(1)), 2)
 
 def pick(items, rule):
+    items = sorted(items, key=lambda it: bool(it.get("sponsored")))  # prefer non-sponsored listings
     for it in items:
         name = str(it.get("name") or it.get("title") or "").lower()
         if not all(w in name for w in rule["must"]): continue
@@ -57,14 +59,15 @@ def main():
     rows = list(csv.DictReader(CSV_PATH.open()))
     fields = list(rows[0].keys())
     updated, flagged = [], []
+    try:
+        results = search_all([rules[r["ID"]]["q"] for r in rows if r["ID"] in rules], token)
+    except Exception as e:
+        sys.exit(f"Apify lookup failed: {str(e)[:200]}. No prices changed.")
     for r in rows:
         rule = rules.get(r["ID"])
         if not rule: continue
         old = float(r["Walmart price ($)"])
-        try:
-            new, name = pick(search(rule["q"], token), rule)
-        except Exception as e:
-            flagged.append(f"{r['ID']}: lookup failed ({str(e)[:80]})"); continue
+        new, name = pick(results.get(rule["q"], []), rule)
         if not new:
             flagged.append(f"{r['ID']}: no matching product found"); continue
         if abs(new - old) / old > MAX_CHANGE:
