@@ -1,46 +1,325 @@
 {
- "_about": "What the weekly price robot searches on Walmart.com for each ingredient. 'must' words must all appear in the product name. 'unit': 'lb' means use the per-pound price. 'size' must appear in the name when given.",
- "chicken_breast": {"q": "Great Value boneless skinless chicken breasts", "must": ["chicken", "breast", "boneless"], "unit": "lb"},
- "chicken_thigh":  {"q": "Great Value boneless skinless chicken thighs", "must": ["chicken", "thigh", "boneless"], "unit": "lb"},
- "ground_beef":    {"q": "Great Value 80/20 ground beef 1 lb", "must": ["ground beef", "80"], "size": "1 lb"},
- "ground_turkey":  {"q": "93% lean ground turkey 1 lb", "must": ["ground turkey", "93"], "size": "1 lb"},
- "pork_chops":     {"q": "boneless pork loin chops", "must": ["pork", "chop", "boneless"], "unit": "lb"},
- "turkey_sausage": {"q": "turkey smoked sausage 13 oz", "must": ["turkey", "sausage"], "size": "13 oz"},
- "tilapia":        {"q": "Great Value frozen tilapia fillets 1 lb", "must": ["tilapia"], "size": "1 lb"},
- "tuna":           {"q": "Great Value chunk light tuna in water 5 oz", "must": ["tuna", "chunk light"], "size": "5 oz"},
- "eggs":           {"q": "Great Value large white eggs 12 count", "must": ["eggs", "large"], "size": "12"},
- "greek_yogurt":   {"q": "Great Value plain nonfat greek yogurt 32 oz", "must": ["greek", "yogurt", "plain"], "size": "32 oz"},
- "milk":           {"q": "Great Value 2% reduced fat milk gallon", "must": ["milk", "2%"], "size": "gallon"},
- "cheese":         {"q": "Great Value finely shredded mexican style cheese 8 oz", "must": ["shredded", "cheese"], "size": "8 oz"},
- "rice":           {"q": "Great Value long grain enriched rice 2 lb", "must": ["long grain", "rice"], "size": "2 lb"},
- "pasta":          {"q": "Great Value spaghetti 16 oz", "must": ["spaghetti"], "size": "16 oz"},
- "oats":           {"q": "Great Value old fashioned oats 42 oz", "must": ["old fashioned", "oats"], "size": "42 oz"},
- "tortillas":      {"q": "Great Value burrito size flour tortillas 10 count", "must": ["flour", "tortillas"], "size": "10"},
- "bread":          {"q": "Great Value 100% whole wheat bread 20 oz", "must": ["whole wheat", "bread"], "size": "20 oz"},
- "black_beans":    {"q": "Great Value black beans 15 oz can", "must": ["black beans"], "size": "15"},
- "pinto_beans":    {"q": "Great Value pinto beans 15 oz can", "must": ["pinto beans"], "size": "15"},
- "lentils":        {"q": "Great Value dry lentils 16 oz", "must": ["lentils"], "size": "16 oz"},
- "diced_tomatoes": {"q": "Great Value diced tomatoes 14.5 oz", "must": ["diced tomatoes"], "size": "14.5"},
- "tomato_paste":   {"q": "Great Value tomato paste 6 oz", "must": ["tomato paste"], "size": "6 oz"},
- "marinara":       {"q": "Great Value marinara pasta sauce 24 oz", "must": ["sauce"], "size": "24 oz"},
- "salsa":          {"q": "Great Value chunky salsa medium 16 oz", "must": ["salsa"], "size": "16 oz"},
- "broth":          {"q": "Great Value chicken broth 32 oz", "must": ["chicken broth"], "size": "32"},
- "corn":           {"q": "Great Value frozen whole kernel sweet corn 12 oz", "must": ["corn"], "size": "12 oz"},
- "broccoli":       {"q": "Great Value frozen broccoli florets 12 oz", "must": ["broccoli"], "size": "12 oz"},
- "mixed_veg":      {"q": "Great Value frozen mixed vegetables 12 oz", "must": ["mixed vegetables"], "size": "12 oz"},
- "peas":           {"q": "Great Value frozen sweet peas 12 oz", "must": ["peas"], "size": "12 oz"},
- "potatoes":       {"q": "fresh russet potatoes 5 lb bag", "must": ["russet", "potato"], "size": "5 lb"},
- "sweet_potato":   {"q": "fresh sweet potatoes each", "must": ["sweet potato"], "unit": "lb"},
- "onion":          {"q": "fresh yellow onions 3 lb bag", "must": ["yellow onion"], "size": "3 lb"},
- "bell_pepper":    {"q": "fresh green bell pepper each", "must": ["green", "pepper"], "size": "each"},
- "carrots":        {"q": "fresh whole carrots 2 lb bag", "must": ["carrots"], "size": "2 lb"},
- "cabbage":        {"q": "fresh green cabbage each", "must": ["cabbage"], "size": "each"},
- "banana":         {"q": "fresh banana each", "must": ["banana"], "size": "each"},
- "lime":           {"q": "fresh lime each", "must": ["lime"], "size": "each"},
- "taco_seasoning": {"q": "Great Value taco seasoning mix 1 oz", "must": ["taco seasoning"], "size": "1 oz"},
- "soy_sauce":      {"q": "Great Value soy sauce 15 oz", "must": ["soy sauce"], "size": "15"},
- "honey":          {"q": "Great Value clover honey 12 oz", "must": ["honey"], "size": "12 oz"},
- "bbq_sauce":      {"q": "Great Value original barbecue sauce 18 oz", "must": ["barbecue", "sauce"], "size": "18 oz"},
- "peanut_butter":  {"q": "Great Value creamy peanut butter 16 oz", "must": ["peanut butter"], "size": "16 oz"},
- "oil":            {"q": "Great Value vegetable oil 48 oz", "must": ["vegetable oil"], "size": "48"}
+ "_about": "What the weekly price robot searches on Walmart.com for each ingredient. 'must' words must all appear in the product name. 'unit': 'lb' means use the per-pound price. 'size' must appear in the name when given. Listings that are organic, multi-packs or name-brand when Great Value was searched are skipped.",
+ "chicken_breast": {
+  "q": "Great Value boneless skinless chicken breasts",
+  "must": [
+   "chicken",
+   "breast",
+   "boneless"
+  ],
+  "unit": "lb"
+ },
+ "chicken_thigh": {
+  "q": "Great Value boneless skinless chicken thighs",
+  "must": [
+   "chicken",
+   "thigh",
+   "boneless"
+  ],
+  "unit": "lb"
+ },
+ "ground_beef": {
+  "q": "Great Value 80/20 ground beef 1 lb",
+  "must": [
+   "ground beef",
+   "80"
+  ],
+  "size": "1 lb"
+ },
+ "ground_turkey": {
+  "q": "Jennie-O 93% lean ground turkey 1 lb",
+  "must": [
+   "turkey",
+   "93"
+  ],
+  "size": "1 lb"
+ },
+ "pork_chops": {
+  "q": "boneless pork loin chops",
+  "must": [
+   "pork",
+   "chop",
+   "boneless"
+  ],
+  "unit": "lb"
+ },
+ "turkey_sausage": {
+  "q": "turkey smoked sausage 13 oz",
+  "must": [
+   "turkey",
+   "sausage"
+  ],
+  "size": "13 oz"
+ },
+ "tilapia": {
+  "q": "Great Value frozen tilapia fillets 1 lb",
+  "must": [
+   "tilapia"
+  ],
+  "size": "1 lb"
+ },
+ "tuna": {
+  "q": "Great Value chunk light tuna in water 5 oz",
+  "must": [
+   "tuna",
+   "chunk light"
+  ],
+  "size": "5 oz"
+ },
+ "eggs": {
+  "q": "Great Value large white eggs 12 count",
+  "must": [
+   "eggs",
+   "large"
+  ],
+  "size": "12"
+ },
+ "greek_yogurt": {
+  "q": "Great Value plain nonfat greek yogurt 32 oz",
+  "must": [
+   "greek",
+   "yogurt",
+   "plain"
+  ],
+  "size": "32 oz"
+ },
+ "milk": {
+  "q": "Great Value 2% reduced fat milk gallon",
+  "must": [
+   "milk",
+   "2%"
+  ],
+  "size": "gallon"
+ },
+ "cheese": {
+  "q": "Great Value finely shredded mexican style cheese 8 oz",
+  "must": [
+   "shredded",
+   "cheese"
+  ],
+  "size": "8 oz"
+ },
+ "rice": {
+  "q": "Great Value long grain enriched rice 2 lb",
+  "must": [
+   "long grain",
+   "rice"
+  ],
+  "size": "2 lb"
+ },
+ "pasta": {
+  "q": "Great Value spaghetti 16 oz",
+  "must": [
+   "spaghetti"
+  ],
+  "size": "16 oz"
+ },
+ "oats": {
+  "q": "Great Value old fashioned oats 42 oz",
+  "must": [
+   "old fashioned",
+   "oats"
+  ],
+  "size": "42 oz"
+ },
+ "tortillas": {
+  "q": "Great Value burrito size flour tortillas 10 count",
+  "must": [
+   "flour",
+   "tortillas"
+  ],
+  "size": "10"
+ },
+ "bread": {
+  "q": "Great Value 100% whole wheat bread 20 oz",
+  "must": [
+   "whole wheat",
+   "bread"
+  ],
+  "size": "20 oz"
+ },
+ "black_beans": {
+  "q": "Great Value black beans 15 oz can",
+  "must": [
+   "black beans"
+  ],
+  "size": "15"
+ },
+ "pinto_beans": {
+  "q": "Great Value pinto beans 15 oz can",
+  "must": [
+   "pinto beans"
+  ],
+  "size": "15"
+ },
+ "lentils": {
+  "q": "Great Value dry lentils 16 oz",
+  "must": [
+   "lentil"
+  ]
+ },
+ "diced_tomatoes": {
+  "q": "Great Value diced tomatoes 14.5 oz",
+  "must": [
+   "diced tomatoes"
+  ],
+  "size": "14.5"
+ },
+ "tomato_paste": {
+  "q": "Great Value tomato paste 6 oz",
+  "must": [
+   "tomato paste"
+  ],
+  "size": "6 oz"
+ },
+ "marinara": {
+  "q": "Great Value marinara pasta sauce 24 oz",
+  "must": [
+   "sauce"
+  ],
+  "size": "24 oz"
+ },
+ "salsa": {
+  "q": "Great Value chunky salsa medium 16 oz",
+  "must": [
+   "salsa"
+  ],
+  "size": "16 oz"
+ },
+ "broth": {
+  "q": "Great Value chicken broth 32 oz",
+  "must": [
+   "chicken broth"
+  ],
+  "size": "32"
+ },
+ "corn": {
+  "q": "Great Value frozen whole kernel sweet corn 12 oz",
+  "must": [
+   "corn"
+  ],
+  "size": "12 oz"
+ },
+ "broccoli": {
+  "q": "Great Value frozen broccoli florets 12 oz",
+  "must": [
+   "broccoli"
+  ],
+  "size": "12 oz"
+ },
+ "mixed_veg": {
+  "q": "Great Value frozen mixed vegetables 12 oz",
+  "must": [
+   "mixed vegetables"
+  ],
+  "size": "12 oz"
+ },
+ "peas": {
+  "q": "Great Value frozen sweet peas 12 oz",
+  "must": [
+   "peas"
+  ],
+  "size": "12 oz"
+ },
+ "potatoes": {
+  "q": "fresh russet potatoes 5 lb bag",
+  "must": [
+   "russet",
+   "potato"
+  ],
+  "size": "5 lb"
+ },
+ "sweet_potato": {
+  "q": "fresh sweet potatoes each",
+  "must": [
+   "sweet potato"
+  ],
+  "unit": "lb"
+ },
+ "onion": {
+  "q": "fresh yellow onions 3 lb bag",
+  "must": [
+   "yellow onion"
+  ],
+  "size": "3 lb"
+ },
+ "bell_pepper": {
+  "q": "fresh green bell pepper each",
+  "must": [
+   "green",
+   "pepper"
+  ],
+  "size": "each"
+ },
+ "carrots": {
+  "q": "fresh whole carrots 2 lb bag",
+  "must": [
+   "carrots"
+  ],
+  "size": "2 lb"
+ },
+ "cabbage": {
+  "q": "fresh green cabbage each",
+  "must": [
+   "cabbage"
+  ],
+  "size": "each"
+ },
+ "banana": {
+  "q": "fresh banana each",
+  "must": [
+   "banana"
+  ],
+  "size": "each"
+ },
+ "lime": {
+  "q": "fresh lime each",
+  "must": [
+   "lime"
+  ],
+  "size": "each"
+ },
+ "taco_seasoning": {
+  "q": "Great Value taco seasoning mix 1 oz",
+  "must": [
+   "taco seasoning"
+  ],
+  "size": "1 oz"
+ },
+ "soy_sauce": {
+  "q": "Great Value soy sauce 15 oz",
+  "must": [
+   "soy sauce"
+  ],
+  "size": "15"
+ },
+ "honey": {
+  "q": "Great Value clover honey 12 oz",
+  "must": [
+   "honey"
+  ],
+  "size": "12 oz"
+ },
+ "bbq_sauce": {
+  "q": "Great Value original barbecue sauce 18 oz",
+  "must": [
+   "barbecue",
+   "sauce"
+  ],
+  "size": "18 oz"
+ },
+ "peanut_butter": {
+  "q": "Great Value creamy peanut butter 16 oz",
+  "must": [
+   "peanut butter"
+  ],
+  "size": "16 oz"
+ },
+ "oil": {
+  "q": "Great Value vegetable oil 48 oz",
+  "must": [
+   "vegetable oil"
+  ],
+  "size": "48"
+ }
 }

@@ -9,6 +9,10 @@ on:
         description: "Report prices only, don't save them"
         type: boolean
         default: true
+      calibrate:
+        description: "First run only: accept big differences from the starting estimates"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -30,6 +34,7 @@ jobs:
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+          MAX_CHANGE: ${{ github.event_name == 'workflow_dispatch' && inputs.calibrate && '3.0' || '0.40' }}
         run: python pipeline/update_prices.py
       - name: Save new prices
         if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}

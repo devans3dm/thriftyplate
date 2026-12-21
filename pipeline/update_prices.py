@@ -10,7 +10,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CSV_PATH = ROOT / "data" / "prices.csv"
 ACTOR = "jamhimself~walmart-search-scraper"
-MAX_CHANGE = 0.40  # a price that moved more than 40% in one check is treated as a bad match
+MAX_CHANGE = float(os.environ.get("MAX_CHANGE") or 0.40)  # a bigger one-week move is treated as a bad match
+SKIP_WORDS = ("organic", "pack)", "-pack", " pack", "multipack", "variety")
 
 def search_all(queries, token):
     """One Apify run for every query; rows come back tagged with their searchQuery."""
@@ -48,6 +49,8 @@ def pick(items, rule):
     for it in items:
         name = str(it.get("name") or it.get("title") or "").lower()
         if not all(w in name for w in rule["must"]): continue
+        if any(w in name for w in SKIP_WORDS): continue
+        if rule["q"].lower().startswith("great value") and "great value" not in name: continue
         if rule.get("size") and rule["size"] != "each" and rule["size"].lower() not in name: continue
         price = unit_price_per_lb(it) if rule.get("unit") == "lb" else item_price(it)
         if price: return price, name
