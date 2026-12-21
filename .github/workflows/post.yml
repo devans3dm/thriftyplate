@@ -1,0 +1,51 @@
+name: Daily ThriftyPlate post
+
+on:
+  schedule:
+    - cron: "30 16 * * *"   # 11:30 AM Eastern (standard time); 12:30 PM during daylight saving
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Render and check only, don't publish"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install renderer
+        run: |
+          pip install playwright==1.49.1
+          python -m playwright install --with-deps chromium
+      - name: Configure git
+        run: |
+          git config user.name "thriftyplate-bot"
+          git config user.email "thriftyplate-bot@users.noreply.github.com"
+      - name: Render, check and publish
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: "17841410264045016"
+          SHEET_ID: "1rrrHIa-_X96-Npl4oxdNksb83_ytXWU8wAdT_oqS6KA"
+          IMAGE_BASE_URL: "https://raw.githubusercontent.com/devans3dm/thriftyplate/main"
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+        run: python pipeline/post.py
+      - name: Keep the preview
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: slides
+          path: posts/
+          if-no-files-found: ignore

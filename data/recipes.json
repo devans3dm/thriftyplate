@@ -1,0 +1,1763 @@
+{
+ "meals": [
+  {
+   "slug": "chicken-burrito-bowls",
+   "title": "Chicken Burrito Bowls",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "grams": 680,
+     "used": "1.5 lb"
+    },
+    {
+     "id": "rice",
+     "grams": 278,
+     "used": "1½ cups dry"
+    },
+    {
+     "id": "black_beans",
+     "grams": 240,
+     "used": "1 can"
+    },
+    {
+     "id": "corn",
+     "grams": 218,
+     "used": "1½ cups"
+    },
+    {
+     "id": "salsa",
+     "grams": 260,
+     "used": "1 cup"
+    },
+    {
+     "id": "taco_seasoning",
+     "grams": 28,
+     "used": "1 packet"
+    },
+    {
+     "id": "lime",
+     "grams": 67,
+     "used": "1 lime"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Simmer 1½ cups rice in 3 cups water, covered, for 18 minutes.",
+     "icon": "rice_pot"
+    },
+    {
+     "text": "Cube the chicken and toss it with the taco seasoning.",
+     "icon": "cutting_board"
+    },
+    {
+     "text": "Cook the chicken in the oil over medium-high heat for 7–8 minutes, until it reaches 165°F inside.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Rinse the beans and warm them with the corn for 4–5 minutes.",
+     "icon": "saucepan"
+    },
+    {
+     "text": "Build the bowls: rice, chicken, beans and corn, salsa and a squeeze of lime.",
+     "icon": "finished_bowl"
+    }
+   ],
+   "tip": "Meal-prep friendly: keeps 4 days in the fridge."
+  },
+  {
+   "slug": "sheet-pan-chicken-potatoes",
+   "title": "Sheet-Pan Chicken & Potatoes",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "grams": 680,
+     "used": "1.5 lb"
+    },
+    {
+     "id": "potatoes",
+     "grams": 900,
+     "used": "2 lb"
+    },
+    {
+     "id": "broccoli",
+     "grams": 340,
+     "used": "1 bag"
+    },
+    {
+     "id": "oil",
+     "grams": 28,
+     "used": "2 tbsp"
+    },
+    {
+     "id": "spices",
+     "grams": 5,
+     "used": "1 tsp each"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 425°F. Cut the potatoes into 1-inch chunks.",
+     "icon": null
+    },
+    {
+     "text": "Toss the potatoes with 1 tbsp oil and spices. Roast 15 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Add the chicken thighs, rubbed with the rest of the oil and spices. Roast 15 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Add the broccoli and roast 10 more minutes, until the chicken reaches 165°F.",
+     "icon": null
+    }
+   ],
+   "tip": "One pan, almost no cleanup."
+  },
+  {
+   "slug": "turkey-chili",
+   "title": "Turkey Chili",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "ground_turkey",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "black_beans",
+     "grams": 240,
+     "used": "1 can"
+    },
+    {
+     "id": "pinto_beans",
+     "grams": 240,
+     "used": "1 can"
+    },
+    {
+     "id": "diced_tomatoes",
+     "grams": 822,
+     "used": "2 cans"
+    },
+    {
+     "id": "onion",
+     "grams": 150,
+     "used": "1 onion"
+    },
+    {
+     "id": "tomato_paste",
+     "grams": 85,
+     "used": "½ can"
+    },
+    {
+     "id": "taco_seasoning",
+     "grams": 28,
+     "used": "1 packet"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the diced onion in the oil for 4 minutes.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Add the turkey and brown it, breaking it up, for 6–7 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Stir in the tomato paste and seasoning, then the tomatoes and rinsed beans.",
+     "icon": null
+    },
+    {
+     "text": "Simmer 20 minutes, stirring now and then.",
+     "icon": null
+    }
+   ],
+   "tip": "Tastes even better on day two."
+  },
+  {
+   "slug": "chicken-fried-rice",
+   "title": "Chicken Fried Rice",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "rice",
+     "grams": 278,
+     "used": "1½ cups dry"
+    },
+    {
+     "id": "eggs",
+     "grams": 200,
+     "used": "4 eggs"
+    },
+    {
+     "id": "mixed_veg",
+     "grams": 340,
+     "used": "1 bag"
+    },
+    {
+     "id": "soy_sauce",
+     "grams": 60,
+     "used": "¼ cup"
+    },
+    {
+     "id": "onion",
+     "grams": 100,
+     "used": "½ onion"
+    },
+    {
+     "id": "oil",
+     "grams": 28,
+     "used": "2 tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice and spread it out to cool. Day-old rice works best.",
+     "icon": "rice_pot"
+    },
+    {
+     "text": "Cook the diced chicken in 1 tbsp oil for 6–7 minutes, until 165°F. Set aside.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Scramble the eggs in the pan, then add the onion and frozen veg for 4 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Add the rice, chicken, soy sauce and the rest of the oil. Stir-fry 3–4 minutes.",
+     "icon": null
+    }
+   ],
+   "tip": "Cold rice keeps it from going mushy."
+  },
+  {
+   "slug": "spaghetti-turkey-meat-sauce",
+   "title": "Spaghetti & Turkey Meat Sauce",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "pasta",
+     "grams": 454,
+     "used": "1 box"
+    },
+    {
+     "id": "ground_turkey",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "marinara",
+     "grams": 680,
+     "used": "1 jar"
+    },
+    {
+     "id": "onion",
+     "grams": 100,
+     "used": "½ onion"
+    },
+    {
+     "id": "spices",
+     "grams": 5,
+     "used": "1 tsp each"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the pasta in salted water as the box directs.",
+     "icon": null
+    },
+    {
+     "text": "Brown the turkey with the diced onion for 7–8 minutes.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Add the marinara and spices. Simmer 10 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Toss with the drained pasta.",
+     "icon": null
+    }
+   ],
+   "tip": "Save ½ cup pasta water to loosen the sauce."
+  },
+  {
+   "slug": "teriyaki-chicken-rice-bowls",
+   "title": "Teriyaki Chicken Rice Bowls",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "grams": 680,
+     "used": "1.5 lb"
+    },
+    {
+     "id": "rice",
+     "grams": 278,
+     "used": "1½ cups dry"
+    },
+    {
+     "id": "broccoli",
+     "grams": 340,
+     "used": "1 bag"
+    },
+    {
+     "id": "soy_sauce",
+     "grams": 60,
+     "used": "¼ cup"
+    },
+    {
+     "id": "honey",
+     "grams": 42,
+     "used": "2 tbsp"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    },
+    {
+     "id": "spices",
+     "grams": 3,
+     "used": "garlic powder"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice.",
+     "icon": "rice_pot"
+    },
+    {
+     "text": "Cut the chicken into bites and cook in the oil for 7–8 minutes, until 165°F.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Stir together the soy sauce, honey and garlic powder. Pour over the chicken and simmer 2 minutes until sticky.",
+     "icon": null
+    },
+    {
+     "text": "Steam the broccoli and serve everything over rice.",
+     "icon": null
+    }
+   ],
+   "tip": "Thighs stay juicy when you reheat them."
+  },
+  {
+   "slug": "beef-bean-burritos",
+   "title": "Beef & Bean Burritos",
+   "servings": 8,
+   "ingredients": [
+    {
+     "id": "ground_beef",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "pinto_beans",
+     "grams": 240,
+     "used": "1 can"
+    },
+    {
+     "id": "rice",
+     "grams": 185,
+     "used": "1 cup dry"
+    },
+    {
+     "id": "tortillas",
+     "grams": 560,
+     "used": "8 tortillas"
+    },
+    {
+     "id": "cheese",
+     "grams": 113,
+     "used": "1 cup"
+    },
+    {
+     "id": "salsa",
+     "grams": 130,
+     "used": "½ cup"
+    },
+    {
+     "id": "taco_seasoning",
+     "grams": 28,
+     "used": "1 packet"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice.",
+     "icon": "rice_pot"
+    },
+    {
+     "text": "Brown the beef for 7 minutes. Drain the fat, then add the seasoning, beans and ¼ cup water.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Fill each tortilla with rice, beef and beans, cheese and salsa.",
+     "icon": "finished_bowl"
+    },
+    {
+     "text": "Roll tight and toast seam-side down in a dry pan for 2 minutes.",
+     "icon": null
+    }
+   ],
+   "tip": "Makes 8. Wrap in foil and freeze for grab-and-go lunches."
+  },
+  {
+   "slug": "bbq-chicken-sweet-potatoes",
+   "title": "BBQ Chicken & Sweet Potatoes",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "grams": 680,
+     "used": "1.5 lb"
+    },
+    {
+     "id": "sweet_potato",
+     "grams": 900,
+     "used": "2 lb"
+    },
+    {
+     "id": "broccoli",
+     "grams": 340,
+     "used": "1 bag"
+    },
+    {
+     "id": "bbq_sauce",
+     "grams": 120,
+     "used": "½ cup"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 425°F. Cube the sweet potatoes, toss with oil and roast 25 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Bake the chicken alongside for 20–22 minutes, until 165°F.",
+     "icon": null
+    },
+    {
+     "text": "Brush the chicken with BBQ sauce for the last 5 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Steam the broccoli. Slice the chicken and plate it up.",
+     "icon": "cutting_board"
+    }
+   ],
+   "tip": "Thin the BBQ sauce with water if it's too thick."
+  },
+  {
+   "slug": "pb-banana-overnight-oats",
+   "title": "PB Banana Overnight Oats",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "oats",
+     "grams": 320,
+     "used": "4 cups"
+    },
+    {
+     "id": "greek_yogurt",
+     "grams": 450,
+     "used": "2 cups"
+    },
+    {
+     "id": "milk",
+     "grams": 480,
+     "used": "2 cups"
+    },
+    {
+     "id": "banana",
+     "grams": 240,
+     "used": "2 bananas"
+    },
+    {
+     "id": "peanut_butter",
+     "grams": 64,
+     "used": "4 tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Split the oats, yogurt and milk between 4 jars.",
+     "icon": "finished_bowl"
+    },
+    {
+     "text": "Stir in 1 tbsp peanut butter per jar.",
+     "icon": null
+    },
+    {
+     "text": "Top with sliced banana.",
+     "icon": null
+    },
+    {
+     "text": "Refrigerate overnight. Eat cold or microwave 1 minute.",
+     "icon": null
+    }
+   ],
+   "tip": "Breakfast for the whole week in 5 minutes."
+  },
+  {
+   "slug": "tuna-pasta-salad",
+   "title": "Tuna Pasta Salad",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "pasta",
+     "grams": 340,
+     "used": "¾ box"
+    },
+    {
+     "id": "tuna",
+     "grams": 339,
+     "used": "3 cans"
+    },
+    {
+     "id": "peas",
+     "grams": 170,
+     "used": "½ bag"
+    },
+    {
+     "id": "greek_yogurt",
+     "grams": 227,
+     "used": "1 cup"
+    },
+    {
+     "id": "onion",
+     "grams": 50,
+     "used": "¼ onion"
+    },
+    {
+     "id": "spices",
+     "grams": 3,
+     "used": "salt and pepper"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the pasta. Add the peas for the last minute, then drain and rinse cold.",
+     "icon": null
+    },
+    {
+     "text": "Mix the yogurt with salt, pepper and the finely diced onion.",
+     "icon": null
+    },
+    {
+     "text": "Fold in the drained tuna, pasta and peas.",
+     "icon": null
+    },
+    {
+     "text": "Chill 30 minutes before serving.",
+     "icon": null
+    }
+   ],
+   "tip": "No reheating needed: a perfect desk lunch."
+  },
+  {
+   "slug": "chicken-rice-soup",
+   "title": "Chicken & Rice Soup",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "rice",
+     "grams": 185,
+     "used": "1 cup dry"
+    },
+    {
+     "id": "carrots",
+     "grams": 200,
+     "used": "3 carrots"
+    },
+    {
+     "id": "onion",
+     "grams": 150,
+     "used": "1 onion"
+    },
+    {
+     "id": "broth",
+     "grams": 1892,
+     "used": "2 cartons"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    },
+    {
+     "id": "spices",
+     "grams": 3,
+     "used": "salt and pepper"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the diced onion and carrots in the oil for 5 minutes.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Add the broth and whole chicken breasts. Simmer 15 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Pull out the chicken, shred it, and add the rice. Simmer 15 minutes.",
+     "icon": "cutting_board"
+    },
+    {
+     "text": "Return the chicken and season to taste.",
+     "icon": null
+    }
+   ],
+   "tip": "The rice soaks up broth overnight, so add water when reheating."
+  },
+  {
+   "slug": "breakfast-burritos",
+   "title": "Breakfast Burritos",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "eggs",
+     "grams": 400,
+     "used": "8 eggs"
+    },
+    {
+     "id": "potatoes",
+     "grams": 450,
+     "used": "1 lb"
+    },
+    {
+     "id": "cheese",
+     "grams": 113,
+     "used": "1 cup"
+    },
+    {
+     "id": "tortillas",
+     "grams": 280,
+     "used": "4 tortillas"
+    },
+    {
+     "id": "salsa",
+     "grams": 130,
+     "used": "½ cup"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dice the potatoes small and cook in the oil, covered, for 12 minutes.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Scramble the eggs into the potatoes.",
+     "icon": null
+    },
+    {
+     "text": "Fill the tortillas with eggs and potatoes, cheese and salsa.",
+     "icon": "finished_bowl"
+    },
+    {
+     "text": "Roll up and toast in a dry pan for 2 minutes.",
+     "icon": null
+    }
+   ],
+   "tip": "Freeze in foil and microwave 2 minutes in the morning."
+  },
+  {
+   "slug": "pork-chops-rice-veggies",
+   "title": "Pork Chops, Rice & Veggies",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "pork_chops",
+     "grams": 680,
+     "used": "1.5 lb"
+    },
+    {
+     "id": "rice",
+     "grams": 278,
+     "used": "1½ cups dry"
+    },
+    {
+     "id": "mixed_veg",
+     "grams": 340,
+     "used": "1 bag"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    },
+    {
+     "id": "spices",
+     "grams": 5,
+     "used": "1 tsp each"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice.",
+     "icon": "rice_pot"
+    },
+    {
+     "text": "Season the chops and sear in the oil over medium-high, 4–5 minutes per side, until 145°F.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Let the chops rest 5 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Cook the veg in the same pan for 4 minutes and serve with the rice.",
+     "icon": null
+    }
+   ],
+   "tip": "145°F with a 5-minute rest keeps pork juicy and safe."
+  },
+  {
+   "slug": "turkey-taco-rice-skillet",
+   "title": "Turkey Taco Rice Skillet",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "ground_turkey",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "rice",
+     "grams": 185,
+     "used": "1 cup dry"
+    },
+    {
+     "id": "black_beans",
+     "grams": 240,
+     "used": "1 can"
+    },
+    {
+     "id": "corn",
+     "grams": 170,
+     "used": "1 cup"
+    },
+    {
+     "id": "salsa",
+     "grams": 260,
+     "used": "1 cup"
+    },
+    {
+     "id": "broth",
+     "grams": 470,
+     "used": "2 cups"
+    },
+    {
+     "id": "taco_seasoning",
+     "grams": 28,
+     "used": "1 packet"
+    },
+    {
+     "id": "cheese",
+     "grams": 57,
+     "used": "½ cup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the turkey in a deep skillet for 6 minutes.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Stir in the seasoning, rice, broth and salsa. Bring to a boil.",
+     "icon": null
+    },
+    {
+     "text": "Cover and simmer on low for 18 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Stir in the beans and corn, top with cheese, cover 3 minutes to melt.",
+     "icon": "saucepan"
+    }
+   ],
+   "tip": "One pan from start to finish."
+  },
+  {
+   "slug": "veggie-egg-muffin-cups",
+   "title": "Veggie Egg Muffin Cups",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "eggs",
+     "grams": 600,
+     "used": "12 eggs"
+    },
+    {
+     "id": "bell_pepper",
+     "grams": 150,
+     "used": "1 pepper"
+    },
+    {
+     "id": "onion",
+     "grams": 75,
+     "used": "⅓ onion"
+    },
+    {
+     "id": "cheese",
+     "grams": 113,
+     "used": "1 cup"
+    },
+    {
+     "id": "oil",
+     "grams": 5,
+     "used": "to grease pan"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 350°F and grease a 12-cup muffin pan.",
+     "icon": null
+    },
+    {
+     "text": "Divide the diced pepper, onion and cheese between the cups.",
+     "icon": null
+    },
+    {
+     "text": "Whisk the eggs with salt and pepper and pour over.",
+     "icon": null
+    },
+    {
+     "text": "Bake 20–22 minutes, until set in the middle.",
+     "icon": null
+    }
+   ],
+   "tip": "3 cups per serving. Keeps 5 days in the fridge."
+  },
+  {
+   "slug": "chicken-parm-pasta",
+   "title": "Chicken Parm Pasta",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "pasta",
+     "grams": 340,
+     "used": "¾ box"
+    },
+    {
+     "id": "marinara",
+     "grams": 680,
+     "used": "1 jar"
+    },
+    {
+     "id": "cheese",
+     "grams": 113,
+     "used": "1 cup"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    },
+    {
+     "id": "spices",
+     "grams": 3,
+     "used": "Italian seasoning"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the pasta.",
+     "icon": null
+    },
+    {
+     "text": "Cube the chicken, season and cook in the oil for 7 minutes, until 165°F.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Add the marinara and simmer 5 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Toss in the pasta, top with cheese and cover until melted.",
+     "icon": null
+    }
+   ],
+   "tip": "Swap in penne if it's cheaper that week."
+  },
+  {
+   "slug": "beef-broccoli-rice-bowls",
+   "title": "Beef & Broccoli Rice Bowls",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "ground_beef",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "broccoli",
+     "grams": 680,
+     "used": "2 bags"
+    },
+    {
+     "id": "rice",
+     "grams": 278,
+     "used": "1½ cups dry"
+    },
+    {
+     "id": "soy_sauce",
+     "grams": 60,
+     "used": "¼ cup"
+    },
+    {
+     "id": "honey",
+     "grams": 21,
+     "used": "1 tbsp"
+    },
+    {
+     "id": "spices",
+     "grams": 3,
+     "used": "garlic powder"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice.",
+     "icon": "rice_pot"
+    },
+    {
+     "text": "Brown the beef for 7 minutes and drain the fat.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Add the broccoli and cook 5 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Stir in the soy sauce, honey and garlic powder. Serve over rice.",
+     "icon": null
+    }
+   ],
+   "tip": "Tastes like takeout for a fraction of the price."
+  },
+  {
+   "slug": "lentil-turkey-sausage-soup",
+   "title": "Lentil & Turkey Sausage Soup",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "lentils",
+     "grams": 340,
+     "used": "1¾ cups"
+    },
+    {
+     "id": "turkey_sausage",
+     "grams": 369,
+     "used": "1 package"
+    },
+    {
+     "id": "carrots",
+     "grams": 200,
+     "used": "3 carrots"
+    },
+    {
+     "id": "onion",
+     "grams": 150,
+     "used": "1 onion"
+    },
+    {
+     "id": "diced_tomatoes",
+     "grams": 411,
+     "used": "1 can"
+    },
+    {
+     "id": "broth",
+     "grams": 946,
+     "used": "1 carton"
+    },
+    {
+     "id": "spices",
+     "grams": 3,
+     "used": "salt and pepper"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brown the sliced sausage for 4 minutes.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Add the diced onion and carrots and cook 4 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Add the rinsed lentils, tomatoes, broth and 2 cups water.",
+     "icon": null
+    },
+    {
+     "text": "Simmer 25 minutes, until the lentils are soft.",
+     "icon": null
+    }
+   ],
+   "tip": "Thick, filling and freezes well."
+  },
+  {
+   "slug": "honey-garlic-chicken-potatoes",
+   "title": "Honey Garlic Chicken & Potatoes",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "chicken_thigh",
+     "grams": 680,
+     "used": "1.5 lb"
+    },
+    {
+     "id": "potatoes",
+     "grams": 900,
+     "used": "2 lb"
+    },
+    {
+     "id": "peas",
+     "grams": 340,
+     "used": "1 bag"
+    },
+    {
+     "id": "honey",
+     "grams": 63,
+     "used": "3 tbsp"
+    },
+    {
+     "id": "soy_sauce",
+     "grams": 30,
+     "used": "2 tbsp"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    },
+    {
+     "id": "spices",
+     "grams": 3,
+     "used": "garlic powder"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 425°F. Roast the cubed potatoes with the oil for 15 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Mix the honey, soy sauce and garlic powder. Coat the chicken.",
+     "icon": null
+    },
+    {
+     "text": "Add the chicken to the pan and roast 20 minutes, until 165°F.",
+     "icon": null
+    },
+    {
+     "text": "Warm the peas and serve on the side.",
+     "icon": "saucepan"
+    }
+   ],
+   "tip": "Spoon the pan sauce over everything."
+  },
+  {
+   "slug": "fish-taco-bowls",
+   "title": "Fish Taco Bowls",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "tilapia",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "rice",
+     "grams": 278,
+     "used": "1½ cups dry"
+    },
+    {
+     "id": "cabbage",
+     "grams": 300,
+     "used": "⅓ head"
+    },
+    {
+     "id": "greek_yogurt",
+     "grams": 120,
+     "used": "½ cup"
+    },
+    {
+     "id": "lime",
+     "grams": 67,
+     "used": "1 lime"
+    },
+    {
+     "id": "salsa",
+     "grams": 130,
+     "used": "½ cup"
+    },
+    {
+     "id": "taco_seasoning",
+     "grams": 14,
+     "used": "½ packet"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice.",
+     "icon": "rice_pot"
+    },
+    {
+     "text": "Season the thawed fillets and pan-fry in the oil for 3 minutes per side.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Mix the shredded cabbage with the yogurt and lime juice.",
+     "icon": null
+    },
+    {
+     "text": "Build bowls with rice, flaked fish, slaw and salsa.",
+     "icon": "finished_bowl"
+    }
+   ],
+   "tip": "Thaw the fish overnight in the fridge."
+  },
+  {
+   "slug": "chicken-quesadillas",
+   "title": "Chicken Quesadillas",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "tortillas",
+     "grams": 280,
+     "used": "4 tortillas"
+    },
+    {
+     "id": "cheese",
+     "grams": 170,
+     "used": "1½ cups"
+    },
+    {
+     "id": "bell_pepper",
+     "grams": 150,
+     "used": "1 pepper"
+    },
+    {
+     "id": "onion",
+     "grams": 100,
+     "used": "½ onion"
+    },
+    {
+     "id": "salsa",
+     "grams": 130,
+     "used": "½ cup"
+    },
+    {
+     "id": "taco_seasoning",
+     "grams": 14,
+     "used": "½ packet"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the diced chicken with the seasoning in the oil for 7 minutes, until 165°F.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Cook the sliced pepper and onion for 4 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Fill half of each tortilla with chicken, veg and cheese, then fold.",
+     "icon": "finished_bowl"
+    },
+    {
+     "text": "Toast 2–3 minutes per side until crisp. Serve with salsa.",
+     "icon": null
+    }
+   ],
+   "tip": "Cut into wedges for easy meal prep."
+  },
+  {
+   "slug": "shepherd-s-pie",
+   "title": "Shepherd's Pie",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "ground_turkey",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "potatoes",
+     "grams": 900,
+     "used": "2 lb"
+    },
+    {
+     "id": "mixed_veg",
+     "grams": 340,
+     "used": "1 bag"
+    },
+    {
+     "id": "milk",
+     "grams": 120,
+     "used": "½ cup"
+    },
+    {
+     "id": "broth",
+     "grams": 240,
+     "used": "1 cup"
+    },
+    {
+     "id": "onion",
+     "grams": 100,
+     "used": "½ onion"
+    },
+    {
+     "id": "tomato_paste",
+     "grams": 30,
+     "used": "2 tbsp"
+    },
+    {
+     "id": "spices",
+     "grams": 3,
+     "used": "salt and pepper"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boil the peeled potatoes 15 minutes, then mash with the milk.",
+     "icon": null
+    },
+    {
+     "text": "Brown the turkey and onion, then stir in the tomato paste, broth and veg. Simmer 5 minutes.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Spread the filling in a baking dish and top with the mash.",
+     "icon": null
+    },
+    {
+     "text": "Bake at 400°F for 20 minutes.",
+     "icon": null
+    }
+   ],
+   "tip": "Comfort food that reheats perfectly."
+  },
+  {
+   "slug": "chicken-lo-mein",
+   "title": "Chicken Lo Mein",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "pasta",
+     "grams": 340,
+     "used": "¾ box"
+    },
+    {
+     "id": "chicken_thigh",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "broccoli",
+     "grams": 340,
+     "used": "1 bag"
+    },
+    {
+     "id": "carrots",
+     "grams": 150,
+     "used": "2 carrots"
+    },
+    {
+     "id": "soy_sauce",
+     "grams": 60,
+     "used": "¼ cup"
+    },
+    {
+     "id": "honey",
+     "grams": 21,
+     "used": "1 tbsp"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the spaghetti and drain.",
+     "icon": null
+    },
+    {
+     "text": "Stir-fry the sliced chicken in the oil for 6–7 minutes, until 165°F.",
+     "icon": "cutting_board"
+    },
+    {
+     "text": "Add the broccoli and shredded carrots for 4 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Toss in the noodles with the soy sauce and honey.",
+     "icon": null
+    }
+   ],
+   "tip": "Spaghetti works great as lo mein noodles."
+  },
+  {
+   "slug": "sausage-potatoes-peppers",
+   "title": "Sausage, Potatoes & Peppers",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "turkey_sausage",
+     "grams": 738,
+     "used": "2 packages"
+    },
+    {
+     "id": "potatoes",
+     "grams": 900,
+     "used": "2 lb"
+    },
+    {
+     "id": "bell_pepper",
+     "grams": 300,
+     "used": "2 peppers"
+    },
+    {
+     "id": "onion",
+     "grams": 150,
+     "used": "1 onion"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Heat the oven to 425°F.",
+     "icon": null
+    },
+    {
+     "text": "Toss the cubed potatoes with the oil and roast 15 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Add the sliced sausage, pepper and onion.",
+     "icon": null
+    },
+    {
+     "text": "Roast 20 more minutes, stirring once.",
+     "icon": null
+    }
+   ],
+   "tip": "Sheet-pan dinner, minimal dishes."
+  },
+  {
+   "slug": "chicken-salad-wraps",
+   "title": "Chicken Salad Wraps",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "greek_yogurt",
+     "grams": 170,
+     "used": "¾ cup"
+    },
+    {
+     "id": "tortillas",
+     "grams": 280,
+     "used": "4 tortillas"
+    },
+    {
+     "id": "cabbage",
+     "grams": 150,
+     "used": "2 cups"
+    },
+    {
+     "id": "carrots",
+     "grams": 100,
+     "used": "1 carrot"
+    },
+    {
+     "id": "spices",
+     "grams": 3,
+     "used": "salt and pepper"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Poach the chicken in simmering water for 15 minutes, until 165°F.",
+     "icon": null
+    },
+    {
+     "text": "Shred the chicken and mix with the yogurt, salt and pepper.",
+     "icon": "cutting_board"
+    },
+    {
+     "text": "Shred the cabbage and carrot.",
+     "icon": null
+    },
+    {
+     "text": "Wrap the chicken salad and slaw in the tortillas.",
+     "icon": "finished_bowl"
+    }
+   ],
+   "tip": "Greek yogurt replaces mayo for extra protein."
+  },
+  {
+   "slug": "baked-ziti",
+   "title": "Baked Ziti",
+   "servings": 5,
+   "ingredients": [
+    {
+     "id": "pasta",
+     "grams": 454,
+     "used": "1 box"
+    },
+    {
+     "id": "ground_beef",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "marinara",
+     "grams": 680,
+     "used": "1 jar"
+    },
+    {
+     "id": "cheese",
+     "grams": 113,
+     "used": "1 cup"
+    },
+    {
+     "id": "greek_yogurt",
+     "grams": 227,
+     "used": "1 cup"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the penne 2 minutes less than the box says.",
+     "icon": null
+    },
+    {
+     "text": "Brown the beef and drain. Stir in the marinara.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Mix the pasta, sauce and yogurt in a baking dish. Top with cheese.",
+     "icon": null
+    },
+    {
+     "text": "Bake at 375°F for 20 minutes.",
+     "icon": null
+    }
+   ],
+   "tip": "Greek yogurt stands in for ricotta."
+  },
+  {
+   "slug": "huevos-rancheros-bowls",
+   "title": "Huevos Rancheros Bowls",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "eggs",
+     "grams": 400,
+     "used": "8 eggs"
+    },
+    {
+     "id": "black_beans",
+     "grams": 480,
+     "used": "2 cans"
+    },
+    {
+     "id": "rice",
+     "grams": 185,
+     "used": "1 cup dry"
+    },
+    {
+     "id": "salsa",
+     "grams": 260,
+     "used": "1 cup"
+    },
+    {
+     "id": "cheese",
+     "grams": 57,
+     "used": "½ cup"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice.",
+     "icon": "rice_pot"
+    },
+    {
+     "text": "Warm the rinsed beans with half the salsa.",
+     "icon": "saucepan"
+    },
+    {
+     "text": "Fry the eggs in the oil, 2 per bowl.",
+     "icon": null
+    },
+    {
+     "text": "Build bowls with rice, beans, eggs, cheese and the rest of the salsa.",
+     "icon": "finished_bowl"
+    }
+   ],
+   "tip": "Works for breakfast or dinner."
+  },
+  {
+   "slug": "turkey-meatballs-pasta",
+   "title": "Turkey Meatballs & Pasta",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "ground_turkey",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "eggs",
+     "grams": 50,
+     "used": "1 egg"
+    },
+    {
+     "id": "oats",
+     "grams": 40,
+     "used": "½ cup"
+    },
+    {
+     "id": "marinara",
+     "grams": 680,
+     "used": "1 jar"
+    },
+    {
+     "id": "pasta",
+     "grams": 340,
+     "used": "¾ box"
+    },
+    {
+     "id": "spices",
+     "grams": 3,
+     "used": "Italian seasoning"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mix the turkey, egg, oats and seasoning. Roll 16 meatballs.",
+     "icon": null
+    },
+    {
+     "text": "Bake at 400°F for 18 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Simmer the meatballs in the marinara for 5 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Serve over the cooked pasta.",
+     "icon": "finished_bowl"
+    }
+   ],
+   "tip": "Oats replace breadcrumbs: cheaper and more fiber."
+  },
+  {
+   "slug": "egg-roll-in-a-bowl",
+   "title": "Egg Roll in a Bowl",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "ground_turkey",
+     "grams": 454,
+     "used": "1 lb"
+    },
+    {
+     "id": "cabbage",
+     "grams": 450,
+     "used": "½ head"
+    },
+    {
+     "id": "carrots",
+     "grams": 150,
+     "used": "2 carrots"
+    },
+    {
+     "id": "onion",
+     "grams": 100,
+     "used": "½ onion"
+    },
+    {
+     "id": "soy_sauce",
+     "grams": 45,
+     "used": "3 tbsp"
+    },
+    {
+     "id": "rice",
+     "grams": 185,
+     "used": "1 cup dry"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    },
+    {
+     "id": "spices",
+     "grams": 3,
+     "used": "garlic powder"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice.",
+     "icon": "rice_pot"
+    },
+    {
+     "text": "Brown the turkey with the onion in the oil for 7 minutes.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Add the shredded cabbage and carrots and cook 6 minutes, until tender.",
+     "icon": null
+    },
+    {
+     "text": "Stir in the soy sauce and garlic powder. Serve over rice.",
+     "icon": null
+    }
+   ],
+   "tip": "All the egg roll flavor, none of the frying."
+  },
+  {
+   "slug": "chicken-fajita-bowls",
+   "title": "Chicken Fajita Bowls",
+   "servings": 4,
+   "ingredients": [
+    {
+     "id": "chicken_breast",
+     "grams": 680,
+     "used": "1.5 lb"
+    },
+    {
+     "id": "bell_pepper",
+     "grams": 300,
+     "used": "2 peppers"
+    },
+    {
+     "id": "onion",
+     "grams": 150,
+     "used": "1 onion"
+    },
+    {
+     "id": "rice",
+     "grams": 278,
+     "used": "1½ cups dry"
+    },
+    {
+     "id": "taco_seasoning",
+     "grams": 28,
+     "used": "1 packet"
+    },
+    {
+     "id": "lime",
+     "grams": 67,
+     "used": "1 lime"
+    },
+    {
+     "id": "salsa",
+     "grams": 130,
+     "used": "½ cup"
+    },
+    {
+     "id": "oil",
+     "grams": 14,
+     "used": "1 tbsp"
+    }
+   ],
+   "steps": [
+    {
+     "text": "Cook the rice.",
+     "icon": "rice_pot"
+    },
+    {
+     "text": "Slice the chicken, toss with the seasoning and cook in the oil for 7 minutes, until 165°F.",
+     "icon": "skillet"
+    },
+    {
+     "text": "Cook the sliced peppers and onion for 5 minutes.",
+     "icon": null
+    },
+    {
+     "text": "Serve over rice with salsa and lime.",
+     "icon": "finished_bowl"
+    }
+   ],
+   "tip": "Make a double batch: it keeps 4 days."
+  }
+ ]
+}
