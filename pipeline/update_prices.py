@@ -3,7 +3,7 @@
 A looked-up price is used only if it passes the checks below; otherwise the old price is kept and the
 item is listed under FLAGGED in the log. Environment: APIFY_TOKEN (secret), DRY_RUN=1 to report only.
 """
-import csv, json, os, re, sys, urllib.parse, urllib.request
+import csv, json, os, re, sys, time, urllib.parse, urllib.request
 from datetime import date
 from pathlib import Path
 
@@ -13,15 +13,27 @@ ACTOR = "jamhimself~walmart-search-scraper"
 MAX_CHANGE = float(os.environ.get("MAX_CHANGE") or 0.40)  # a bigger one-week move is treated as a bad match
 SKIP_WORDS = ("organic", "pack)", "-pack", " pack", "multipack", "variety")
 
+def _api(path, token, body=None):
+    url = f"https://api.apify.com/v2/{path}{'&' if '?' in path else '?'}token={token}"
+    data = json.dumps(body).encode() if body is not None else None
+    req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
+    return json.loads(urllib.request.urlopen(req, timeout=60).read())
+
 def search_all(queries, token):
-    """One Apify run for every query; rows come back tagged with their searchQuery."""
-    url = f"https://api.apify.com/v2/acts/{ACTOR}/run-sync-get-dataset-items?token={token}&timeout=290"
-    body = {"searchQueries": queries, "maxResults": 4}
-    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
-    rows = json.loads(urllib.request.urlopen(req, timeout=300).read())
+    """One Apify run for every query; waits for it to finish, then reads rows tagged with their searchQuery."""
+    run = _api(f"acts/{ACTOR}/runs", token, {"searchQueries": queries, "maxResults": 4})["data"]
+    for _ in range(120):  # up to about 20 minutes
+        if run["status"] in ("SUCCEEDED", "FAILED", "ABORTED", "TIMED-OUT"):
+            break
+        time.sleep(10)
+        run = _api(f"actor-runs/{run['id']}", token)["data"]
+    if run["status"] != "SUCCEEDED":
+        raise RuntimeError(f"Apify run ended with status {run['status']}")
+    rows = _api(f"datasets/{run['defaultDatasetId']}/items?clean=true&format=json", token)
     by_query = {}
     for r in rows:
         by_query.setdefault(r.get("searchQuery"), []).append(r)
+    print(f"Apify returned {len(rows)} listings for {len(by_query)} searches")
     return by_query
 
 def money(v):
