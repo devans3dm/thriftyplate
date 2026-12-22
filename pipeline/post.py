@@ -101,7 +101,8 @@ def main():
     recipes = json.loads((ROOT / "data" / "recipes.json").read_text())["meals"]
     state = json.loads(STATE.read_text()) if STATE.exists() else {"posted": []}
     done = {p["slug"] for p in state["posted"]}
-    queue = [m for m in recipes if m["slug"] not in done] or recipes  # start over after the last meal
+    queue = [m for m in recipes if m["slug"] not in done]  # every meal posts once; never repeat
+    print(f"{len(queue)} unposted meals left in data/recipes.json")
     prices = fetch_prices()
     today = date.today().isoformat()
     month = date.today().strftime("%b %Y")
