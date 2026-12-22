@@ -107,13 +107,16 @@ def main():
     month = date.today().strftime("%b %Y")
     note = f"Est. Walmart prices, Cleveland OH, {month}. Prices vary by store."
     for meal in queue:
+        art = ROOT / "assets" / "covers" / f"{meal['slug']}.png"
+        if not art.exists():
+            print(f"SKIP {meal['title']}: no cover art (assets/covers/{art.name})")
+            continue
         m, problems = price_meal(meal, prices)
         if problems:
             print(f"SKIP {meal['title']}: {'; '.join(problems)}")
             continue
-        art = ROOT / "assets" / "covers" / f"{m['slug']}.png"
         out = ROOT / "posts" / today
-        paths = render(m, out, note, art if art.exists() else None, os.environ.get("CHROME_PATH"))
+        paths = render(m, out, note, art, os.environ.get("CHROME_PATH"))
         caption = build_caption(m, month)
         (out / "caption.txt").write_text(caption)
         print(f"Rendered {m['title']}: ${m['per_serving']:.2f}/serving, {m['nutrition']['protein_g']}g protein")
@@ -134,7 +137,7 @@ def main():
         subprocess.run(["git", "push"], check=True, cwd=ROOT)
         print(f"Published {m['title']} (media {media_id})")
         return
-    sys.exit("No meal passed the checks today. Update prices in the Google Sheet.")
+    sys.exit("Nothing posted: no unposted meal has cover art and passes the checks. See the SKIP lines above.")
 
 if __name__ == "__main__":
     main()
